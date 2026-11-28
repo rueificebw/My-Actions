@@ -1,6 +1,6 @@
 # 自动签到工具
 
-支持轻书架、GLaDOS、Archive Bot、ESJ Zone、WorkBuddy、中国移动云盘 每日自动签到。
+支持轻书架、Archive Bot、ESJ Zone、WorkBuddy、中国移动云盘、芯幻、NeoSekai 每日自动签到。
 
 
 ## 使用方法
@@ -19,14 +19,6 @@
 |-------------|------|
 | `LNS_EMAIL` | 轻书架登录邮箱 |
 | `LNS_PASSWORD` | 轻书架登录密码 |
-
-#### GLaDOS 签到配置
-
-| Secret 名称 | 说明 |
-|-------------|------|
-| `GLADOS_COOKIE` | GLaDOS 的 Cookie |
-| `GLADOS_USER_AGENT` | 浏览器 User-Agent |
-| `GLADOS_BASE_URL` | 默认为 `https://glados.one` |
 
 #### Archive Bot 签到配置
 
@@ -60,6 +52,20 @@ xxxx-xxxx-xxxx
 | Secret 名称 |
 |-------------|
 | `CLOUD139_AUTH` |
+
+#### 芯幻 签到配置
+
+| Secret 名称 | 说明 |
+|-------------|------|
+| `XHCYV_USERNAME` | 芯幻用户名或邮箱 |
+| `XHCYV_PASSWORD` | 芯幻密码 |
+
+#### NeoSekai 签到配置
+
+| Secret 名称 | 说明 |
+|-------------|------|
+| `NEOSEKAI_USERNAME` | NeoSekai 用户名 |
+| `NEOSEKAI_PASSWORD` | NeoSekai 密码 |
 
 
 ### 3. 手动触发测试
