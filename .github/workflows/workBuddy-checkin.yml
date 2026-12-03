@@ -2,7 +2,7 @@ name: WorkBuddy 签到
 
 on:
   schedule:
-    - cron: '0 22 * * *'
+    - cron: '0 20 * * *'
   workflow_dispatch:
 
 jobs:

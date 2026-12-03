@@ -3,7 +3,7 @@ name: ESJ Zone 每日评论
 on:
   workflow_dispatch:
   schedule:
-    - cron: '30 21 * * *'
+    - cron: '30 19 * * *'
 
 jobs:
   checkin:

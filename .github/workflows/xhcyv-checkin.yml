@@ -2,7 +2,7 @@ name: 芯幻签到
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '30 21 * * *'
   workflow_dispatch:
 
 jobs:
